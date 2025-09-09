@@ -311,7 +311,7 @@
     const user = JSON.parse(localStorage.getItem("bytemindUser"));
 
     if (!user || !user.email) {
-      window.location.href = "/login";
+      window.location.href = "https://criusbehera.github.io/ByteMind-Copy/login";
       return;
     }
 
@@ -337,7 +337,7 @@
   function signOut() {
     localStorage.removeItem("bytemindUser");
     alert("Signed out successfully.");
-    window.location.href = "/login";
+    window.location.href = "https://criusbehera.github.io/ByteMind-Copy/login";
   }
 </script>
 
@@ -409,7 +409,7 @@
   <section id="sessions">
     <h2>Upcoming & Past Sessions</h2>
 
-    <a href="/session" class="session-button">🔗 View All Sessions</a>
+    <a href="https://criusbehera.github.io/ByteMind-Copy/session" class="session-button">🔗 View All Sessions</a>
 
     <div class="neon-warning">! THE DATES MAY CHANGE !</div>
   </section>

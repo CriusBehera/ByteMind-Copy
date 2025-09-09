@@ -32,7 +32,7 @@ const provider = new GoogleAuthProvider();
 // 🔁 Auto-redirect if already logged in
 const cachedUser = JSON.parse(localStorage.getItem("bytemindUser"));
 if (cachedUser && cachedUser.email) {
-  window.location.href = "/";
+  window.location.href = "https://criusbehera.github.io/ByteMind-Copy/";
 }
 
 // 🔐 Email Sign-In with Verification Check + Resend
@@ -52,7 +52,7 @@ document.getElementById("emailLoginForm").addEventListener("submit", (e) => {
           uid: user.uid,
           name: name
         }));
-        window.location.href = "/";
+        window.location.href = "https://criusbehera.github.io/ByteMind-Copy/";
       } else {
         alert("⚠️ Your email is not verified. Sending a new verification email...");
         await sendEmailVerification(user);
@@ -101,7 +101,7 @@ window.signInGoogle = () => {
         uid: user.uid,
         name: name
       }));
-      window.location.href = "/";
+      window.location.href = "https://criusbehera.github.io/ByteMind-Copy/";
     })
     .catch((error) => {
       alert("Google Sign-In failed: " + error.message);
